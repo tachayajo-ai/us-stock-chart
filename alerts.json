@@ -30,16 +30,6 @@
     "created": "2026-11-06"
   },
   {
-    "id": "e3b776fae9",
-    "ticker": "NVDA",
-    "kind": "below",
-    "target": 150.0,
-    "iv": null,
-    "mos": null,
-    "note": "",
-    "created": "2026-11-07"
-  },
-  {
     "id": "08fe016974",
     "ticker": "ASML",
     "kind": "below",
