@@ -38,5 +38,15 @@
     "mos": null,
     "note": "",
     "created": "2026-11-07"
+  },
+  {
+    "id": "5a61310ffb",
+    "ticker": "NVDA",
+    "kind": "below",
+    "target": 117.0,
+    "iv": null,
+    "mos": null,
+    "note": "",
+    "created": "2026-12-06"
   }
 ]
